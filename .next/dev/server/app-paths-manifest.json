@@ -1,0 +1,15 @@
+{
+  "/api/announcements/route": "app/api/announcements/route.js",
+  "/api/api-keys/route": "app/api/api-keys/route.js",
+  "/api/attendance/route": "app/api/attendance/route.js",
+  "/api/auth/route": "app/api/auth/route.js",
+  "/api/classes/route": "app/api/classes/route.js",
+  "/api/dashboard/route": "app/api/dashboard/route.js",
+  "/api/exams/route": "app/api/exams/route.js",
+  "/api/fees/route": "app/api/fees/route.js",
+  "/api/settings/route": "app/api/settings/route.js",
+  "/api/students/route": "app/api/students/route.js",
+  "/api/subjects/route": "app/api/subjects/route.js",
+  "/api/teachers/route": "app/api/teachers/route.js",
+  "/page": "app/page.js"
+}
